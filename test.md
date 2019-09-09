@@ -1,1 +1,1 @@
-[test](.javascript:alert(1);)
+[test](http://javascript:alert(1);)
